@@ -12,5 +12,11 @@ When you register for your first event, the system automatically creates an acco
 
 If you are not signed in, you will be presented a form where you enter your email address. We will send a login link to that email address. Follow the instructions in the email, and you will be logged in.
 
-Your profile will show basic account information, as well as any events that you are registered for. If can't make an event that you've registered for, you can withdraw. This makes it clear to the ride leaders that they shouldn't be expecting you. You can withdraw at any time.
+Your profile will show basic account information, as well as any events that you are registered for.
+
+# Withdrawing
+
+If can't make an event that you've registered for, you can withdraw. Visit your profile page, find the applicable event, and click withdraw. This will mark your registration as withdrawn, and helps the ride leaders keep track of who is coming and not.
+
+If you change your mind, you can register again for as long as the registration is open.
 
