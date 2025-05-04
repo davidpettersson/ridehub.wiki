@@ -1,3 +1,9 @@
+# Ride Leader
+
+## How do I share information with ride leaders?
+
+Members that have registered and indicated that they want to be ride leaders will be able to see all registrations for that event. They are also able to see emergency contact details after requesting that they are shown.
+
 # Routes
 
 ## Does RideHub replace Ride With GPS?
