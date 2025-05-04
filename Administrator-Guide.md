@@ -51,6 +51,20 @@ You do not need to create any rides, but if you do, these will be presented to t
 
 Not to be filled out.
 
+### Saving and updating
 
-## 
-# How to cancel an event
+Once saved, the event will be published automatically to the web page. If you need to update anything, simply find the event in the admin and make the changes you need.
+
+## How to cancel an event
+
+Cancelling an event is done by going to the event list, checking the small box in front of the event you want to cancel, and then selecting Cancel event from the drop-down with actions above the list.
+
+You will be transferred to a cancellation page, where you will see the impact of cancelling. You must provide a reason for cancelling, and this cancellation message will be forwarded to everyone who is confirmed for the event. Members that have withdrawn will not receive any cancellation message. 
+
+Once called, the upcoming events list will show the event, but it will be stricken and be marked as cancelled, showing the reason.
+
+It is intentionally not possible to reinstate a cancelled event as it causes confusion with members if we should keep changing the status. Create a new event if necessary.
+
+## How to archive/delete an event
+
+Not yet possible, but planned.
