@@ -68,3 +68,11 @@ It is intentionally not possible to reinstate a cancelled event as it causes con
 ## How to archive/delete an event
 
 Not yet possible, but planned.
+
+## How to view all registrations
+
+You can see basic information about who is registered at the bottom of the event page in the admin.
+
+Additionally, you can also access a registrations page with basic formatting, suitable for copy/pasting into Excel. Go to the event list, and click the registrations link for the event you want to review. A new plainly formatted page is presented showing all registration information. 
+
+Copy/paste this information into Excel, and format the data as a table. That way you can search, filter and extract the information you need.
